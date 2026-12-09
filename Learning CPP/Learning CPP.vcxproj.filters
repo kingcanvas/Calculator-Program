@@ -14,24 +14,41 @@
       <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
     </Filter>
     <Filter Include="src">
-      <UniqueIdentifier>{10b4e0a7-f829-4ca7-b478-ddedabb0d1e4}</UniqueIdentifier>
+      <UniqueIdentifier>{76fca7b1-0c18-4e60-a2d6-52f59718029d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\math">
+      <UniqueIdentifier>{e4f3a44a-b783-4b94-b90f-738ae8d6f49e}</UniqueIdentifier>
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="main.cpp">
+    <ClCompile Include="src\main.cpp">
       <Filter>src</Filter>
     </ClCompile>
-    <ClCompile Include="add.cpp">
-      <Filter>src</Filter>
+    <ClCompile Include="src\math\add.cpp">
+      <Filter>src\math</Filter>
     </ClCompile>
-    <ClCompile Include="multiply.cpp">
-      <Filter>src</Filter>
+    <ClCompile Include="src\math\divide.cpp">
+      <Filter>src\math</Filter>
     </ClCompile>
-    <ClCompile Include="divide.cpp">
-      <Filter>src</Filter>
+    <ClCompile Include="src\math\multiply.cpp">
+      <Filter>src\math</Filter>
     </ClCompile>
-    <ClCompile Include="subtract.cpp">
-      <Filter>src</Filter>
+    <ClCompile Include="src\math\subtract.cpp">
+      <Filter>src\math</Filter>
     </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\math\add.h">
+      <Filter>src\math</Filter>
+    </ClInclude>
+    <ClInclude Include="src\math\divide.h">
+      <Filter>src\math</Filter>
+    </ClInclude>
+    <ClInclude Include="src\math\multiply.h">
+      <Filter>src\math</Filter>
+    </ClInclude>
+    <ClInclude Include="src\math\subtract.h">
+      <Filter>src\math</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>

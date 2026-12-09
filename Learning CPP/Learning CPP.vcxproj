@@ -18,6 +18,19 @@
       <Platform>x64</Platform>
     </ProjectConfiguration>
   </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\main.cpp" />
+    <ClCompile Include="src\math\add.cpp" />
+    <ClCompile Include="src\math\divide.cpp" />
+    <ClCompile Include="src\math\multiply.cpp" />
+    <ClCompile Include="src\math\subtract.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\math\add.h" />
+    <ClInclude Include="src\math\divide.h" />
+    <ClInclude Include="src\math\multiply.h" />
+    <ClInclude Include="src\math\subtract.h" />
+  </ItemGroup>
   <PropertyGroup Label="Globals">
     <VCProjectVersion>18.0</VCProjectVersion>
     <Keyword>Win32Proj</Keyword>
@@ -139,13 +152,6 @@
       <EnableSegmentHeap>true</EnableSegmentHeap>
     </Manifest>
   </ItemDefinitionGroup>
-  <ItemGroup>
-    <ClCompile Include="add.cpp" />
-    <ClCompile Include="divide.cpp" />
-    <ClCompile Include="main.cpp" />
-    <ClCompile Include="multiply.cpp" />
-    <ClCompile Include="subtract.cpp" />
-  </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>
